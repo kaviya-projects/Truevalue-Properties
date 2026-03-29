@@ -15,6 +15,111 @@
 
 <!-- MAIN CSS -->
 <link rel="stylesheet" href="style.css">
+
+<!-- ✅ FIXED CSS -->
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-title img {
+  width: 45px;
+}
+
+.site-title h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* CONTAINER */
+
+.container{
+width:98%;
+max-width:1600px;
+margin:auto;
+padding:0 20px;
+}
+
+/* TOPBAR */
+
+.topbar{
+background:#0b3d91;
+color:white;
+padding:8px 0;
+font-size:14px;
+}
+
+.topbar .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* Grid Fix */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+@media(max-width: 768px){
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact Form Inputs */
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+}
+
+/* Floating Buttons Fix */
+.floating-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+
+.float-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+}
+
+.phone-btn {
+  background: #2563eb;
+}
+
+.whatsapp-btn {
+  background: #22c55e;
+}
+</style>
+
 </head>
 
 <body>
@@ -31,20 +136,17 @@
 <div class="navbar">
   <div class="container">
 
-    <!-- LOGO -->
     <div class="site-title">
       <img src="logo.png" alt="Truevalue Logo">
       <h1>Truevalue Properties</h1>
     </div>
 
-    <!-- HAMBURGER -->
     <div class="menu-toggle" id="menu-toggle">
       <span></span>
       <span></span>
       <span></span>
     </div>
 
-    <!-- NAV LINKS -->
     <div class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="project.html">Projects</a>
@@ -58,25 +160,22 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-overlay"></div>
-
   <div class="hero-content">
     <h1>Contact Truevalue Properties</h1>
     <p>We are here to help you find the best property.</p>
   </div>
 </section>
 
-<!-- CONTACT SECTION -->
+<!-- CONTACT -->
 <section class="section">
   <div class="container">
 
     <h2>Send Us Your Enquiry</h2>
 
     <div class="contact-grid">
-
-      <!-- CONTACT FORM -->
       <div class="contact-card">
 
-        <form action="#" method="POST">
+        <form>
 
           <div class="grid-2">
             <input type="text" placeholder="First Name" required>
@@ -97,79 +196,61 @@
         </form>
 
       </div>
-
     </div>
 
   </div>
 </section>
 
-<!-- FLOATING BUTTONS -->
+<!-- FLOAT BUTTONS -->
 <div class="floating-buttons">
-
-  <a href="tel:+919876543210" class="float-btn phone-btn">
+  <a href="tel:+919629637170" class="float-btn phone-btn">
     <i class="fa-solid fa-phone"></i>
   </a>
 
-  <a href="https://wa.me/919876543210" class="float-btn whatsapp-btn" target="_blank">
+  <a href="https://wa.me/919629637170" class="float-btn whatsapp-btn" target="_blank">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
-
 </div>
 
 <!-- FOOTER -->
 <footer class="footer">
-
   <div class="footer-container">
 
-    <!-- BRAND -->
     <div class="footer-box brand">
       <h3>Truevalue Properties</h3>
       <p>Premium Plots & Villas in Chennai</p>
       <p>Your trusted partner for secure and high-growth real estate investments.</p>
     </div>
 
-    <!-- FEATURED -->
     <div class="footer-box">
       <h4>Featured Properties</h4>
-
       <a href="#">BI City – Red Hills</a>
       <a href="#">BI City – Thiruvallur</a>
       <a href="#">BI City – Minjur</a>
       <a href="#">BI City – Ponneri</a>
-      <a href="#">BI City – Beach Resort</a>
-      <a href="#">BI City – Villas</a>
     </div>
 
-    <!-- PROJECTS -->
     <div class="footer-box">
       <h4>Projects</h4>
-
       <a href="#">BI City</a>
       <a href="#">Aishwariyam Township</a>
       <a href="#">DTCP Approved Layouts</a>
-      <a href="#">Ready to Build Plots</a>
-      <a href="#">Villas & Houses</a>
     </div>
 
-    <!-- CONTACT -->
     <div class="footer-box contact">
       <h4>Contact</h4>
-
-      <p><i class="fas fa-phone"></i> +91 96296 37170</p>
-      <p><i class="fas fa-map-marker-alt"></i> Chennai</p>
-      <p><i class="fas fa-envelope"></i> info@truevalueproperties.com</p>
+      <p>+91 96296 37170</p>
+      <p>Chennai</p>
+      <p>info@truevalueproperties.com</p>
     </div>
 
   </div>
 
-  <!-- BOTTOM -->
   <div class="footer-bottom">
-    <p>© 2026 Truevalue Properties • Designed for Premium Living</p>
+    <p>© 2026 Truevalue Properties</p>
   </div>
-
 </footer>
 
-<!-- ✅ IMPORTANT: JS FILE (FIX) -->
 <script src="script.js"></script>
 
 </body>
